@@ -1,0 +1,8 @@
+class Longest {
+    public static void main(String[] args){
+        String s="I love programming",w="",l="";
+        for(String x:s.split(" "))
+            if(x.length()>l.length()) l=x;
+        System.out.print(l);
+    }
+}
